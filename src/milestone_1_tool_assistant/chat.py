@@ -31,7 +31,7 @@ MAX_TOOL_CALLS = 8
 def run_turn(msgs: list) -> str:
     calls = 0
     while True:
-        resp = client.messages.create(model=MODEL,
+        resp = client.messages.create(model=MODEL, system=SYSTEM,
             max_tokens=1000, tools=TOOLS, messages=msgs)
                                                                                                                                                                 
         msgs.append({"role": "assistant", "content": resp.content})  
