@@ -1,0 +1,17 @@
+PT. AIEA
+FORMULIR PENGGANTIAN BIAYA PENGOBATAN KARYAWAN
+MEDICAL CLAIM REQUEST FORM
+
+Nama       : JONA
+Departemen : IT
+N.I.K      : 1123
+
+No | Tgl Kwitansi | Nilai Kwitansi | Ditanggung Perusahaan | Kode Pengobatan
+1  | 2024-01-03   | Rp 479.924     | Rp 479.924            | 2  - vaksin anak
+2  | 2024-01-21   | Rp 900.000     | Rp 800.000            | 10 - frame
+3  | 2024-01-21   | Rp 600.000     | Rp 500.000            | 10 - lensa
+
+Total          | Rp 1.979.924  | Rp 1.779.924
+
+Tanggal Pengajuan : 23 Januari 2024
+Pemohon           : JONATHAN
