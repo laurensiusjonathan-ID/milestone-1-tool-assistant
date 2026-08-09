@@ -1,8 +1,8 @@
-from . import calculator, fx#, files
+from . import calculator, fx, files
  
 REGISTRY = {"calculator": calculator.run,
-             "get_fx_rate": fx.run}
-            # "read_data": files.run}
+             "get_fx_rate": fx.run,
+             "read_data": files.run}
  
 TOOLS = [
   {"name": "calculator",
@@ -18,5 +18,10 @@ TOOLS = [
        {"base": {"type": "string"},
         "quote": {"type": "string"}},
        "required": ["base", "quote"]}},
-  # ... fx and files defined the same way
+  {"name": "read_data",
+   "description": "Read a text file from disk and return its full contents. "
+     "Use for ANY file reading instead of guessing file contents.",
+   "input_schema": {"type": "object", "properties":
+     {"path": {"type": "string"}},
+     "required": ["path"]}},
 ]
